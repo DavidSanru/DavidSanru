@@ -1,4 +1,4 @@
-# Hola, soy David 👋
+# Hola, soy David 
 
 Estudio el Grado en Ciencia de Datos e Inteligencia Artificial en la ETSISI (UPM), en Madrid. Me centro sobre todo en el **machine learning** y el **deep learning**: desde preparar bien los datos hasta elegir, ajustar y evaluar el modelo.
 
@@ -6,7 +6,7 @@ Me importa entender **por qué un modelo funciona (o falla)** más allá de la m
 
 Abajo tienes un resumen de las técnicas y herramientas con las que trabajo.
 
-## 🧠 Machine learning
+## Machine learning
 
 - **Modelos supervisados:** regresión logística y polinomial, árboles de decisión, Random Forest, KNN, SVM (lineal y con kernels) y SGD.
 - **Gradient boosting:** XGBoost, LightGBM y CatBoost, con ajuste fino de hiperparámetros.
@@ -17,41 +17,41 @@ Abajo tienes un resumen de las técnicas y herramientas con las que trabajo.
 - **Aprendizaje no supervisado:** clustering y sistemas de recomendación.
 - **Series temporales:** predicción probabilística y validación *walk-forward*.
 
-## 🔥 Deep learning
+## Deep learning
 
 - **Redes neuronales** con TensorFlow/Keras: arquitectura, regularización con dropout, optimizador Adam, pesos de clase e integración con scikit-learn mediante SciKeras.
 - **Formación en** CNNs, transfer learning, Transformers y neuroevolución.
 - Comparar las redes con modelos clásicos de forma honesta: cuándo compensan y cuándo un boosting bien ajustado rinde igual o mejor.
 
-## 🎮 Aprendizaje por refuerzo
+## Aprendizaje por refuerzo
 
 - Diseño de **entornos personalizados** y agentes con **Q-Learning, SARSA y Monte Carlo**, comparando su rendimiento.
 
-## 👁️ Visión por computador
+## Visión por computador
 
 - Procesado de imágenes con **OpenCV** y reconocimiento de texto (OCR).
 - Aplicación de visión por computador a datos clínicos con dashboards interactivos en **R/Shiny**.
 
-## 🧬 Optimización y sistemas inteligentes
+## Optimización y sistemas inteligentes
 
 - **Algoritmos genéticos** (problemas tipo viajante de comercio y ajuste de controladores PID).
 - **Web scraping** para construir conjuntos de datos propios.
 - **Robótica con ROS2:** pipelines de sensores y controladores autónomos.
 
-## 🗄️ Bases de datos
+## Bases de datos
 
 - **SQL (MySQL):** modelado entidad-relación, creación de esquemas, consultas con `JOIN`, `GROUP BY`, `HAVING` y `CASE`, **triggers**, **procedimientos almacenados** y pruebas de ambos, conectando todo desde Python.
 - **NoSQL:** Redis (rankings y recomendación), Cassandra (modelado por consultas), MongoDB (agregaciones) y Neo4j (grafos y Graph Data Science).
 - PostgreSQL.
 
-## 🏗️ Big Data e ingeniería de datos
+## Big Data e ingeniería de datos
 
 - **Ecosistema Hadoop/Spark:** HDFS, MapReduce, YARN y Spark.
 - **Conceptos de arquitectura:** ETL/ELT, Data Lake, Data Warehouse, OLAP y orquestación.
 - Construcción de **pipelines** con n8n, MinIO, RabbitMQ y PostgreSQL.
 - Conocimientos de RAG y modelos vectoriales.
 
-## 🛠️ Stack
+## Stack
 
 **Lenguajes:** Python, SQL, R
 **Datos y ML:** pandas, NumPy, scikit-learn, imbalanced-learn, XGBoost, LightGBM, CatBoost
